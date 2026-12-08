@@ -255,14 +255,36 @@
     "experienceRating": 4,
     "studentFeedback": "Applied Statistics lectures have clear real-world datasets, though assignment rubrics could be shared earlier.",
     "suggestions": "Publish grading rubrics at the same time as assignment prompts.",
-    "processingStatus": "Pending",
+    "processingStatus": "Processed",
     "validationStatus": "Valid",
     "validationIssues": [],
     "isDuplicate": false,
     "isIncomplete": false,
     "isInvalid": false,
-    "aiAnalysis": null,
-    "processedAt": null
+    "aiAnalysis": {
+      "category": "Academic Feedback",
+      "sentiment": "Positive",
+      "summary": "The student praises the real-world datasets used in Applied Statistics lectures but suggests releasing assignment grading rubrics earlier to improve clarity.",
+      "keywords": [
+        "Applied Statistics",
+        "real-world datasets",
+        "assignment rubrics",
+        "grading transparency",
+        "course feedback"
+      ],
+      "importantTopics": [
+        "Course Material Quality",
+        "Assessment Clarity"
+      ],
+      "recommendations": [
+        "Publish grading rubrics simultaneously with assignment prompts.",
+        "Maintain the use of real-world datasets in lectures."
+      ],
+      "aiSource": "gemini_api"
+    },
+    "processedAt": "2026-12-08T20:43:10.679Z",
+    "retryCount": 5,
+    "lastError": null
   },
   {
     "responseId": "SMP-1008",
@@ -277,14 +299,36 @@
     "experienceRating": 5,
     "studentFeedback": "AutoCAD & Structural BIM bootcamp was extremely well paced with hands-on exercises and helpful mentors.",
     "suggestions": "Offer an intermediate follow-up module next semester.",
-    "processingStatus": "Pending",
+    "processingStatus": "Processed",
     "validationStatus": "Valid",
     "validationIssues": [],
     "isDuplicate": false,
     "isIncomplete": false,
     "isInvalid": false,
-    "aiAnalysis": null,
-    "processedAt": null
+    "aiAnalysis": {
+      "category": "Event Feedback",
+      "sentiment": "Positive",
+      "summary": "Ananya Sharma, a 2nd-year Civil Engineering student, rated the AutoCAD & Structural BIM bootcamp 5 out of 5, praising the pacing, hands-on exercises, and mentors. She suggested offering an intermediate follow-up module next semester.",
+      "keywords": [
+        "AutoCAD bootcamp",
+        "Structural BIM",
+        "hands-on exercises",
+        "mentors",
+        "intermediate module"
+      ],
+      "importantTopics": [
+        "Workshop Experience",
+        "Curriculum Extension"
+      ],
+      "recommendations": [
+        "Develop and offer an intermediate follow-up module for the AutoCAD & Structural BIM bootcamp next semester.",
+        "Maintain the current hands-on exercise and mentoring approach for future technical workshops."
+      ],
+      "aiSource": "gemini_api"
+    },
+    "processedAt": "2026-12-08T20:43:11.984Z",
+    "retryCount": 5,
+    "lastError": null
   },
   {
     "responseId": "SMP-1009",
@@ -348,14 +392,36 @@
     "experienceRating": 1,
     "studentFeedback": "Three oscilloscopes in Lab 204 were out of calibration and no technician was available during the afternoon slot.",
     "suggestions": "Schedule bi-weekly equipment calibration and assign standby lab technicians.",
-    "processingStatus": "Pending",
+    "processingStatus": "Processed",
     "validationStatus": "Valid",
     "validationIssues": [],
     "isDuplicate": false,
     "isIncomplete": false,
     "isInvalid": false,
-    "aiAnalysis": null,
-    "processedAt": null
+    "aiAnalysis": {
+      "category": "Technical Issues",
+      "sentiment": "Negative",
+      "summary": "A second-year electrical engineering student reported uncalibrated equipment in Lab 204 and the absence of a technician during the afternoon slot, negatively impacting their lab access experience.",
+      "keywords": [
+        "oscilloscopes",
+        "lab equipment",
+        "calibration",
+        "technician",
+        "electrical engineering"
+      ],
+      "importantTopics": [
+        "Laboratory Equipment Maintenance",
+        "Staff Availability"
+      ],
+      "recommendations": [
+        "Schedule bi-weekly equipment calibration for all lab hardware.",
+        "Ensure standby lab technicians are present during afternoon slots."
+      ],
+      "aiSource": "gemini_api"
+    },
+    "processedAt": "2026-12-08T20:43:13.142Z",
+    "retryCount": 5,
+    "lastError": null
   },
   {
     "responseId": "SMP-1012",
@@ -370,13 +436,36 @@
     "experienceRating": 4,
     "studentFeedback": "Entrepreneurship pitch night gave great feedback from alumni mentors, though Q&A time felt slightly rushed.",
     "suggestions": "Allocate 5 extra minutes per team for mentor Q&A.",
-    "processingStatus": "Pending",
+    "processingStatus": "Processed",
     "validationStatus": "Valid",
     "validationIssues": [],
     "isDuplicate": false,
     "isIncomplete": false,
     "isInvalid": false,
-    "aiAnalysis": null,
-    "processedAt": null
+    "aiAnalysis": {
+      "category": "Event Feedback",
+      "sentiment": "Positive",
+      "summary": "The student had a positive experience at the entrepreneurship pitch night, benefiting from valuable alumni mentor feedback, although they felt the Q&A session was too brief.",
+      "keywords": [
+        "pitch night",
+        "alumni mentors",
+        "entrepreneurship",
+        "Q&A time",
+        "event feedback"
+      ],
+      "importantTopics": [
+        "Event Experience",
+        "Mentorship",
+        "Time Management"
+      ],
+      "recommendations": [
+        "Extend the Q&A time allocation by 5 minutes per team for future pitch events.",
+        "Gather further feedback on mentor interactions to optimize networking opportunities."
+      ],
+      "aiSource": "gemini_api"
+    },
+    "processedAt": "2026-12-08T20:43:14.243Z",
+    "retryCount": 5,
+    "lastError": null
   }
 ]

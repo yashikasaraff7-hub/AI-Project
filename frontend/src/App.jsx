@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { Info, CheckCircle2, AlertTriangle, XCircle, X } from 'lucide-react';
 import { Sidebar } from './components/Sidebar';
 import { TopBar } from './components/TopBar';
@@ -16,7 +16,8 @@ import { api } from './api/client';
 
 export default function App() {
   const [activePage, setActivePage] = useState('dashboard');
-  const [dataSource, setDataSource] = useState('all'); // 'all' | 'live' | 'sample'
+  const [dataSource, setDataSource] = useState('live'); // 'all' | 'live' | 'sample'
+  const didInitialSync = useRef(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [integrationStatus, setIntegrationStatus] = useState(null);
   const [counts, setCounts] = useState({ total: 0, sample: 0, live: 0 });
@@ -43,6 +44,11 @@ export default function App() {
       ]);
       setIntegrationStatus(intRes);
       if (respRes.counts) setCounts(respRes.counts);
+      if (!didInitialSync.current && intRes?.sheets?.connected) {
+        didInitialSync.current = true;
+        await api.syncGoogleSheets();
+        setRefreshTrigger((v) => v + 1);
+      }
     } catch (err) {
       // Backend might still be booting on initial paint
       console.warn('Meta check:', err.message);

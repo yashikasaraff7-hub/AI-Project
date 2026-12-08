@@ -2,6 +2,7 @@ node_modules/
 dist/
 .env
 backend/.env
+backend/service-account.json
 backend/src/data/runtimeConfig.json
 backend/src/data/liveStore.json
 backend/src/data/automationLogs.json
