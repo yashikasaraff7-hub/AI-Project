@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+backend/.env
+backend/src/data/runtimeConfig.json
+backend/src/data/liveStore.json
+backend/src/data/automationLogs.json
+backend/src/data/promptHistory.json
+*.log
+.DS_Store
+
+.git-project/

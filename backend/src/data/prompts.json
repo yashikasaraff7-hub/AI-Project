@@ -1,0 +1,26 @@
+[
+  {
+    "id": "prompt_classification",
+    "name": "PROMPT 1: RESPONSE CLASSIFICATION",
+    "title": "Response Classification & Keyword Extraction",
+    "description": "Classifies a student response into one of the 7 predefined categories, determines sentiment, and extracts key topics in structured JSON.",
+    "variable": "{{response}}",
+    "template": "Analyse the following student response.\n\nIdentify its category, sentiment, and important keywords.\n\nAllowed categories: Student Registration, Academic Feedback, General Feedback, Technical Issues, Event Feedback, Suggestions, Other.\nAllowed sentiments: Positive, Negative, Neutral.\n\nReturn the output in structured JSON with keys: \"category\", \"sentiment\", \"keywords\" (array of strings), \"confidenceNote\" (string).\n\nResponse:\n{{response}}"
+  },
+  {
+    "id": "prompt_summarisation",
+    "name": "PROMPT 2: RESPONSE SUMMARISATION",
+    "title": "Structured Feedback Summarisation",
+    "description": "Generates a structured breakdown covering the main issue, positive/negative observations, suggestions, and key findings.",
+    "variable": "{{response}}",
+    "template": "Analyse the following student feedback.\n\nGenerate a meaningful summary containing:\n\n* Main issue.\n* Positive observations.\n* Negative observations.\n* Important suggestions.\n* Key findings.\n\nReturn the output as structured JSON with keys: \"mainIssue\", \"positiveObservations\" (array), \"negativeObservations\" (array), \"importantSuggestions\" (array), \"keyFindings\" (array), \"conciseSummary\" (string).\n\nResponse:\n{{response}}"
+  },
+  {
+    "id": "prompt_report",
+    "name": "PROMPT 3: REPORT GENERATION",
+    "title": "Aggregate Cohort Report Generation",
+    "description": "Synthesizes multiple collected student responses into distribution metrics, recurring themes, findings, and actionable recommendations.",
+    "variable": "{{responses}}",
+    "template": "Analyse the collected student responses.\n\nGenerate:\n\n* Total responses.\n* Category distribution.\n* Sentiment distribution.\n* Common issues.\n* Important keywords.\n* Major findings.\n* Recommendations.\n\nReturn the output as structured JSON with keys: \"totalResponses\" (number), \"categoryDistribution\" (object), \"sentimentDistribution\" (object), \"commonIssues\" (array), \"importantKeywords\" (array), \"majorFindings\" (array), \"recommendations\" (array), \"executiveSummary\" (string).\n\nResponses:\n{{responses}}"
+  }
+]
